@@ -1,5 +1,7 @@
 # Intra-Pod Confidence Studio
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://intra-pod-confidence-studio.streamlit.app/)
+
 ## Overview
 The **Intra-Pod Confidence Studio** is a machine learning tool designed to forecast ad spot impressions and model intra-pod variability. 
 
